@@ -1,0 +1,37 @@
+body {
+  background: #f8f9fa;
+  font-family: Inter, Arial, sans-serif;
+}
+
+.container-root {
+  padding: 18px;
+}
+
+.org-node {
+  border: 1px solid #888;
+  padding: 12px;
+  border-radius: 8px;
+  background: #eef;
+  min-width: 220px;
+  text-align: center;
+}
+
+.job-node {
+  border: 1px solid #4a7;
+  padding: 10px;
+  border-radius: 8px;
+  background: #eafff0;
+  min-width: 200px;
+}
+
+.candidate-item {
+  border-bottom: 1px solid #ccc;
+  padding: 4px 0;
+}
+
+.tree-wrapper {
+  overflow-x: auto;
+  padding: 12px 0;
+}
+
+.small-muted { font-size: 12px; color: #666; }
